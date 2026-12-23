@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#0B1226</color>
+    <color name="sun">#FFC98F</color>
+
+    <style name="Theme.AirPlayTv" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">@color/ink</item>
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:colorAccent">@color/sun</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Dialog.AirPlayTv" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">#1A2442</item>
+        <item name="android:colorBackgroundFloating">#1A2442</item>
+        <item name="android:colorAccent">@color/sun</item>
+    </style>
+</resources>

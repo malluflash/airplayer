@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlayer</string>
+    <string name="notification_channel_name">AirPlayer</string>
+    <string name="notification_ready">Ready to receive AirPlay on \"%1$s\"</string>
+    <string name="notification_mirroring">Mirroring to \"%1$s\"</string>
+    <string name="settings_device_name_label">Name this TV</string>
+    <string name="settings_save">Save</string>
+    <string name="licences_title">Open-source licences</string>
+</resources>
